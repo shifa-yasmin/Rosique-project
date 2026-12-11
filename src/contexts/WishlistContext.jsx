@@ -11,15 +11,13 @@ export const WishlistProvider = ({ children }) => {
   const [wishlistItems, setWishlistItems] = useState([]);
   const [loading, setLoading] = useState(false);
 
-  const loadWishlist = useCallback(async () => {
-    if (!user) {
-      setWishlistItems([]);
-      return;
-    }
-    setLoading(true);
+  const activeUserId = user?.id || 'guest';
+
+  const loadWishlist = useCallback(async (showLoader = true) => {
+    if (showLoader) setLoading(true);
     try {
       const [rows, products] = await Promise.all([
-        wishlistService.getAll({ userId: user.id }),
+        wishlistService.getAll({ userId: activeUserId }),
         productService.getAll(),
       ]);
       const productMap = new Map(products.map((p) => [p.id, p]));
@@ -34,12 +32,12 @@ export const WishlistProvider = ({ children }) => {
     } catch (err) {
       console.error('Failed to load wishlist:', err);
     } finally {
-      setLoading(false);
+      if (showLoader) setLoading(false);
     }
-  }, [user]);
+  }, [activeUserId]);
 
   useEffect(() => {
-    loadWishlist();
+    loadWishlist(true);
   }, [loadWishlist]);
 
   const isInWishlist = useCallback(
@@ -49,37 +47,33 @@ export const WishlistProvider = ({ children }) => {
 
   const toggleWishlist = useCallback(
     async (product) => {
-      if (!user) {
-        showToast('Please sign in to save pieces to your wishlist.', 'info');
-        return false;
-      }
       const existing = wishlistItems.find((item) => item.productId === product.id);
       if (existing) {
         await wishlistService.remove(existing.id);
-        await loadWishlist();
+        setWishlistItems((prev) => prev.filter((item) => item.id !== existing.id));
         showToast(`${product.name} removed from wishlist.`, 'info');
         return false;
       }
-      await wishlistService.create({
+      const created = await wishlistService.create({
         id: `wish-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
-        userId: user.id,
+        userId: activeUserId,
         productId: product.id,
         addedAt: new Date().toISOString(),
       });
-      await loadWishlist();
+      setWishlistItems((prev) => [...prev, { ...created, product }]);
       showToast(`${product.name} saved to your wishlist.`);
       return true;
     },
-    [user, wishlistItems, loadWishlist, showToast]
+    [activeUserId, wishlistItems, showToast]
   );
 
   const removeFromWishlist = useCallback(
     async (wishlistId) => {
       await wishlistService.remove(wishlistId);
-      await loadWishlist();
+      setWishlistItems((prev) => prev.filter((item) => item.id !== wishlistId));
       showToast('Removed from wishlist.', 'info');
     },
-    [loadWishlist, showToast]
+    [showToast]
   );
 
   return (
@@ -91,7 +85,7 @@ export const WishlistProvider = ({ children }) => {
         isInWishlist,
         toggleWishlist,
         removeFromWishlist,
-        reloadWishlist: loadWishlist,
+        reloadWishlist: () => loadWishlist(false),
       }}
     >
       {children}

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Eye, EyeOff, Lock } from 'lucide-react';
+import { Eye, EyeOff } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 
 const LoginPage = () => {
@@ -39,12 +39,6 @@ const LoginPage = () => {
     } finally {
       setSubmitting(false);
     }
-  };
-
-  const fillDemo = (demoEmail, demoPass) => {
-    setEmail(demoEmail);
-    setPassword(demoPass);
-    setError('');
   };
 
   return (
@@ -172,36 +166,6 @@ const LoginPage = () => {
             Create an Account
           </Link>
         </p>
-
-        {/* Demo Seed Accounts Notice */}
-        <div className="mt-8 pt-6 border-t border-[#EAE2D7] space-y-3">
-          <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.18em] text-[#9B7F4E]">
-            <Lock className="w-3.5 h-3.5" />
-            <span>Local Demo Credentials (JSON Server)</span>
-          </div>
-          <div className="grid grid-cols-2 gap-2">
-            <button
-              type="button"
-              onClick={() => fillDemo('elena@rosique.com', 'User@123')}
-              className="p-2.5 text-left bg-[#F8F6F1] border border-[#E5DDD0] hover:border-[#B89B68] transition-colors"
-            >
-              <p className="text-[10px] uppercase tracking-wider text-[#9B7F4E]">Customer Demo</p>
-              <p className="text-[11px] text-[#252321] truncate">elena@rosique.com</p>
-            </button>
-            <button
-              type="button"
-              onClick={() => fillDemo('admin@rosique.com', 'Admin@123')}
-              className="p-2.5 text-left bg-[#F8F6F1] border border-[#E5DDD0] hover:border-[#B89B68] transition-colors"
-            >
-              <p className="text-[10px] uppercase tracking-wider text-[#9B7F4E]">Admin Demo</p>
-              <p className="text-[11px] text-[#252321] truncate">admin@rosique.com</p>
-            </button>
-          </div>
-          <p className="text-[10px] text-[#6E675F] leading-relaxed">
-            Note: Authentication runs against local JSON Server for demonstration purposes only and
-            is not intended for production security.
-          </p>
-        </div>
       </div>
     </div>
   );

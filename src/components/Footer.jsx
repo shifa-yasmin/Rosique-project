@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Instagram, Facebook, Mail, MapPin, Phone } from 'lucide-react';
+import { Instagram, Facebook, Mail, MapPin } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -110,13 +110,10 @@ const Footer = () => {
                 <MapPin className="w-4 h-4 text-[#B89B68] shrink-0 mt-0.5" />
                 <span>14 Kala Ghoda Heritage Lane, Fort, Mumbai 400001</span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#B89B68] shrink-0" />
-                <span>+91 22 4890 2100</span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#B89B68] shrink-0" />
-                <span>concierge@rosique.com</span>
+              <li>
+                <Link to="/contact" className="hover:text-white transition-colors">
+                  Book a Private Appointment
+                </Link>
               </li>
             </ul>
           </div>

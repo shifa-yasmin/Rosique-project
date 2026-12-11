@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
-import { Search, SlidersHorizontal, X } from 'lucide-react';
+import { Search, SlidersHorizontal } from 'lucide-react';
 import { productService, categoryService } from '../services/api';
 import ProductCard from '../components/ProductCard';
 
@@ -16,7 +16,6 @@ const ProductsPage = () => {
   const [selectedCategory, setSelectedCategory] = useState(routeCategory || 'All');
   const [specialFilter, setSpecialFilter] = useState(searchParams.get('filter') || 'all');
   const [maxPrice, setMaxPrice] = useState(250000);
-  const [inStockOnly, setInStockOnly] = useState(false);
   const [sortBy, setSortBy] = useState('featured');
   const [filtersOpen, setFiltersOpen] = useState(false);
 
@@ -57,10 +56,6 @@ const ProductsPage = () => {
       list = list.filter((p) => p.featured);
     }
 
-    if (inStockOnly) {
-      list = list.filter((p) => p.available && p.stock > 0);
-    }
-
     list = list.filter((p) => p.price <= maxPrice);
 
     if (searchTerm.trim()) {
@@ -92,17 +87,7 @@ const ProductsPage = () => {
     }
 
     return list;
-  }, [products, selectedCategory, specialFilter, inStockOnly, maxPrice, searchTerm, sortBy]);
-
-  const resetFilters = () => {
-    setSearchTerm('');
-    setSelectedCategory(routeCategory || 'All');
-    setSpecialFilter('all');
-    setMaxPrice(250000);
-    setInStockOnly(false);
-    setSortBy('featured');
-    setSearchParams({});
-  };
+  }, [products, selectedCategory, specialFilter, maxPrice, searchTerm, sortBy]);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 lg:py-20">
@@ -159,7 +144,7 @@ const ProductsPage = () => {
 
       {/* Expandable Filter Panel */}
       {filtersOpen && (
-        <div className="bg-white border border-[#E5DDD0] p-6 mb-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="bg-white border border-[#E5DDD0] p-6 mb-10 grid grid-cols-1 sm:grid-cols-3 gap-6">
           <div>
             <label className="block text-[10px] uppercase tracking-[0.2em] text-[#6E675F] mb-2">
               Category
@@ -208,24 +193,6 @@ const ProductsPage = () => {
               className="w-full accent-[#252321]"
             />
           </div>
-
-          <div className="flex flex-col justify-between">
-            <label className="flex items-center gap-2.5 text-xs text-[#252321] cursor-pointer mt-2">
-              <input
-                type="checkbox"
-                checked={inStockOnly}
-                onChange={(e) => setInStockOnly(e.target.checked)}
-                className="accent-[#252321]"
-              />
-              In Stock Only
-            </label>
-            <button
-              onClick={resetFilters}
-              className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-[#9B7F4E] hover:text-[#252321] mt-3"
-            >
-              <X className="w-3.5 h-3.5" /> Reset Filters
-            </button>
-          </div>
         </div>
       )}
 
@@ -242,12 +209,6 @@ const ProductsPage = () => {
           <p className="text-xs text-[#6E675F]">
             Try adjusting your category, price range, or search terms.
           </p>
-          <button
-            onClick={resetFilters}
-            className="px-6 py-2.5 bg-[#252321] text-white text-xs uppercase tracking-[0.18em]"
-          >
-            Clear All Filters
-          </button>
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-12">

@@ -1,6 +1,5 @@
-import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ShoppingBag, Minus, Plus, Trash2, ArrowRight, Tag } from 'lucide-react';
+import { ShoppingBag, Minus, Plus, Trash2, ArrowRight } from 'lucide-react';
 import { useCart } from '../contexts/CartContext';
 import { formatPrice } from '../utils/formatters';
 import LuxuryImage from '../components/LuxuryImage';
@@ -11,29 +10,12 @@ const CartPage = () => {
     loading,
     subtotal,
     shipping,
-    discount,
     grandTotal,
-    appliedCoupon,
     updateQuantity,
     removeFromCart,
-    applyCouponCode,
-    removeCoupon,
   } = useCart();
 
   const navigate = useNavigate();
-  const [couponInput, setCouponInput] = useState('');
-  const [couponError, setCouponError] = useState('');
-
-  const handleApplyCoupon = async (e) => {
-    e.preventDefault();
-    setCouponError('');
-    try {
-      await applyCouponCode(couponInput);
-      setCouponInput('');
-    } catch (err) {
-      setCouponError(err.message);
-    }
-  };
 
   if (loading) {
     return (
@@ -157,38 +139,6 @@ const CartPage = () => {
                 Order Summary
               </h2>
 
-              {/* Coupon */}
-              <div>
-                {appliedCoupon ? (
-                  <div className="flex items-center justify-between bg-[#F8F6F1] border border-[#B89B68] px-3.5 py-2.5 text-xs">
-                    <span className="flex items-center gap-2 text-[#252321] font-medium">
-                      <Tag className="w-3.5 h-3.5 text-[#B89B68]" />
-                      {appliedCoupon.code} applied
-                    </span>
-                    <button onClick={removeCoupon} className="text-rose-700 hover:underline">
-                      Remove
-                    </button>
-                  </div>
-                ) : (
-                  <form onSubmit={handleApplyCoupon} className="flex gap-2">
-                    <input
-                      type="text"
-                      value={couponInput}
-                      onChange={(e) => setCouponInput(e.target.value)}
-                      placeholder="Privilege code (e.g. ROSIQUE10)"
-                      className="flex-1 px-3 py-2 bg-[#F8F6F1] border border-[#D8C3A5] text-xs focus:outline-none"
-                    />
-                    <button
-                      type="submit"
-                      className="px-4 py-2 bg-[#252321] text-white text-[10px] uppercase tracking-[0.16em]"
-                    >
-                      Apply
-                    </button>
-                  </form>
-                )}
-                {couponError && <p className="text-xs text-rose-700 mt-1.5">{couponError}</p>}
-              </div>
-
               <div className="space-y-3 text-sm border-b border-[#EAE2D7] pb-5">
                 <div className="flex justify-between text-[#6E675F]">
                   <span>Subtotal</span>
@@ -200,12 +150,6 @@ const CartPage = () => {
                     {shipping === 0 ? 'Complimentary' : formatPrice(shipping)}
                   </span>
                 </div>
-                {discount > 0 && (
-                  <div className="flex justify-between text-emerald-800">
-                    <span>Privilege Discount</span>
-                    <span>-{formatPrice(discount)}</span>
-                  </div>
-                )}
               </div>
 
               <div className="flex justify-between items-baseline">

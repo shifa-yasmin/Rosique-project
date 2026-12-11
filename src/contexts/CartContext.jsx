@@ -12,16 +12,13 @@ export const CartProvider = ({ children }) => {
   const [appliedCoupon, setAppliedCoupon] = useState(null);
   const [loading, setLoading] = useState(false);
 
-  const loadCart = useCallback(async () => {
-    if (!user) {
-      setCartItems([]);
-      setAppliedCoupon(null);
-      return;
-    }
-    setLoading(true);
+  const activeUserId = user?.id || 'guest';
+
+  const loadCart = useCallback(async (showLoader = true) => {
+    if (showLoader) setLoading(true);
     try {
       const [rows, products] = await Promise.all([
-        cartService.getAll({ userId: user.id }),
+        cartService.getAll({ userId: activeUserId }),
         productService.getAll(),
       ]);
       const productMap = new Map(products.map((p) => [p.id, p]));
@@ -38,7 +35,7 @@ export const CartProvider = ({ children }) => {
     } finally {
       setLoading(false);
     }
-  }, [user]);
+  }, [activeUserId]);
 
   useEffect(() => {
     loadCart();
@@ -46,10 +43,6 @@ export const CartProvider = ({ children }) => {
 
   const addToCart = useCallback(
     async (product, quantity = 1, selectedSize = '', selectedColour = '') => {
-      if (!user) {
-        showToast('Please sign in to add pieces to your bag.', 'info');
-        return false;
-      }
       if (!product.available || product.stock <= 0) {
         showToast('This piece is currently out of stock.', 'error');
         return false;
@@ -72,26 +65,30 @@ export const CartProvider = ({ children }) => {
           return false;
         }
         await cartService.update(existing.id, { quantity: nextQty });
+        setCartItems((prev) =>
+          prev.map((item) => (item.id === existing.id ? { ...item, quantity: nextQty } : item))
+        );
       } else {
         if (quantity > product.stock) {
           showToast(`Only ${product.stock} piece(s) available in stock.`, 'error');
           return false;
         }
-        await cartService.create({
+        const newRow = {
           id: `cart-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
-          userId: user.id,
+          userId: activeUserId,
           productId: product.id,
           quantity,
           selectedSize: size,
           selectedColour: colour,
-        });
+        };
+        const created = await cartService.create(newRow);
+        setCartItems((prev) => [...prev, { ...created, product }]);
       }
 
-      await loadCart();
       showToast(`${product.name} added to your shopping bag.`);
       return true;
     },
-    [user, cartItems, loadCart, showToast]
+    [activeUserId, cartItems, showToast]
   );
 
   const updateQuantity = useCallback(
@@ -100,7 +97,7 @@ export const CartProvider = ({ children }) => {
       if (!target) return;
       if (nextQty <= 0) {
         await cartService.remove(cartId);
-        await loadCart();
+        setCartItems((prev) => prev.filter((item) => item.id !== cartId));
         return;
       }
       if (nextQty > target.product.stock) {
@@ -108,18 +105,20 @@ export const CartProvider = ({ children }) => {
         return;
       }
       await cartService.update(cartId, { quantity: nextQty });
-      await loadCart();
+      setCartItems((prev) =>
+        prev.map((item) => (item.id === cartId ? { ...item, quantity: nextQty } : item))
+      );
     },
-    [cartItems, loadCart, showToast]
+    [cartItems, showToast]
   );
 
   const removeFromCart = useCallback(
     async (cartId) => {
       await cartService.remove(cartId);
-      await loadCart();
+      setCartItems((prev) => prev.filter((item) => item.id !== cartId));
       showToast('Item removed from bag.', 'info');
     },
-    [loadCart, showToast]
+    [showToast]
   );
 
   const clearCart = useCallback(async () => {

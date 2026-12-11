@@ -97,9 +97,12 @@
       "subcategory": "Solitaire",
       "images": [
         "/images/rings/ring-01.jpg",
-        "/images/rings/ring-02.jpg"
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-03.jpg",
+        "/images/rings/ring-04.jpg",
+        "/images/rings/ring-05.jpg"
       ],
-      "stock": 6,
+      "stock": 5,
       "sku": "RSQ-RNG-001",
       "material": "18k Recycled Yellow Gold & VVS1 Diamond",
       "jewelleryType": "Fine Ring",
@@ -133,9 +136,12 @@
       "subcategory": "Bands",
       "images": [
         "/images/rings/ring-02.jpg",
-        "/images/rings/ring-01.jpg"
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-03.jpg",
+        "/images/rings/ring-04.jpg",
+        "/images/rings/ring-05.jpg"
       ],
-      "stock": 14,
+      "stock": 13,
       "sku": "RSQ-RNG-002",
       "material": "18k Champagne Gold & Natural Diamonds",
       "jewelleryType": "Eternity Band",
@@ -167,7 +173,10 @@
       "subcategory": "Solitaire",
       "images": [
         "/images/rings/ring-03.jpg",
-        "/images/rings/ring-01.jpg"
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-04.jpg",
+        "/images/rings/ring-05.jpg"
       ],
       "stock": 6,
       "sku": "RSQ-RNG-003",
@@ -201,7 +210,10 @@
       "subcategory": "Bands",
       "images": [
         "/images/rings/ring-04.jpg",
-        "/images/rings/ring-02.jpg"
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-03.jpg",
+        "/images/rings/ring-05.jpg"
       ],
       "stock": 9,
       "sku": "RSQ-RNG-004",
@@ -234,7 +246,10 @@
       "subcategory": "Signet",
       "images": [
         "/images/rings/ring-05.jpg",
-        "/images/rings/ring-01.jpg"
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-03.jpg",
+        "/images/rings/ring-04.jpg"
       ],
       "stock": 5,
       "sku": "RSQ-RNG-005",
@@ -267,6 +282,9 @@
       "subcategory": "Solitaire",
       "images": [
         "/images/rings/ring-06.jpg",
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-03.jpg",
         "/images/rings/ring-04.jpg"
       ],
       "stock": 4,
@@ -301,7 +319,10 @@
       "subcategory": "Bridal",
       "images": [
         "/images/rings/ring-07.jpg",
-        "/images/rings/ring-01.jpg"
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-03.jpg",
+        "/images/rings/ring-04.jpg"
       ],
       "stock": 3,
       "sku": "RSQ-RNG-007",
@@ -334,7 +355,10 @@
       "subcategory": "Pendants",
       "images": [
         "/images/necklaces/necklace-01.jpg",
-        "/images/necklaces/necklace-03.jpg"
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-04.jpg",
+        "/images/necklaces/necklace-05.jpg"
       ],
       "stock": 12,
       "sku": "RSQ-NCK-001",
@@ -367,9 +391,12 @@
       "subcategory": "Chains",
       "images": [
         "/images/necklaces/necklace-02.jpg",
-        "/images/necklaces/necklace-04.jpg"
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-04.jpg",
+        "/images/necklaces/necklace-05.jpg"
       ],
-      "stock": 9,
+      "stock": 8,
       "sku": "RSQ-NCK-002",
       "material": "18k Solid Italian Yellow Gold & Diamond",
       "jewelleryType": "Collar Necklace",
@@ -398,7 +425,10 @@
       "subcategory": "Pendants",
       "images": [
         "/images/necklaces/necklace-03.jpg",
-        "/images/necklaces/necklace-01.jpg"
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-04.jpg",
+        "/images/necklaces/necklace-05.jpg"
       ],
       "stock": 8,
       "sku": "RSQ-NCK-003",
@@ -429,7 +459,10 @@
       "subcategory": "Chains",
       "images": [
         "/images/necklaces/necklace-04.jpg",
-        "/images/necklaces/necklace-02.jpg"
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-05.jpg"
       ],
       "stock": 6,
       "sku": "RSQ-NCK-004",
@@ -460,7 +493,10 @@
       "subcategory": "Chains",
       "images": [
         "/images/necklaces/necklace-05.jpg",
-        "/images/necklaces/necklace-02.jpg"
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-04.jpg"
       ],
       "stock": 10,
       "sku": "RSQ-NCK-005",
@@ -491,9 +527,12 @@
       "subcategory": "Medallions",
       "images": [
         "/images/necklaces/necklace-06.jpg",
-        "/images/necklaces/necklace-01.jpg"
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-04.jpg"
       ],
-      "stock": 11,
+      "stock": 10,
       "sku": "RSQ-NCK-006",
       "material": "18k Yellow Gold & Baroque Pearl",
       "jewelleryType": "Layered Necklace",
@@ -522,7 +561,10 @@
       "subcategory": "Pendants",
       "images": [
         "/images/necklaces/necklace-07.jpg",
-        "/images/necklaces/necklace-01.jpg"
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-04.jpg"
       ],
       "stock": 5,
       "sku": "RSQ-NCK-007",
@@ -553,7 +595,10 @@
       "subcategory": "Hoops",
       "images": [
         "/images/earrings/earrings-01.jpg",
-        "/images/earrings/earrings-03.jpg"
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-04.jpg",
+        "/images/earrings/earrings-05.jpg"
       ],
       "stock": 11,
       "sku": "RSQ-EAR-001",
@@ -585,7 +630,10 @@
       "subcategory": "Drops",
       "images": [
         "/images/earrings/earrings-02.jpg",
-        "/images/earrings/earrings-06.jpg"
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-04.jpg",
+        "/images/earrings/earrings-05.jpg"
       ],
       "stock": 16,
       "sku": "RSQ-EAR-002",
@@ -615,9 +663,12 @@
       "subcategory": "Hoops",
       "images": [
         "/images/earrings/earrings-03.jpg",
-        "/images/earrings/earrings-01.jpg"
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-04.jpg",
+        "/images/earrings/earrings-05.jpg"
       ],
-      "stock": 8,
+      "stock": 7,
       "sku": "RSQ-EAR-003",
       "material": "18k White Gold & Micro-Pavé Diamonds",
       "jewelleryType": "Hoop Earrings",
@@ -646,7 +697,10 @@
       "subcategory": "Drops",
       "images": [
         "/images/earrings/earrings-04.jpg",
-        "/images/earrings/earrings-02.jpg"
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-05.jpg"
       ],
       "stock": 12,
       "sku": "RSQ-EAR-004",
@@ -676,7 +730,10 @@
       "subcategory": "Huggies",
       "images": [
         "/images/earrings/earrings-05.jpg",
-        "/images/earrings/earrings-01.jpg"
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-04.jpg"
       ],
       "stock": 14,
       "sku": "RSQ-EAR-005",
@@ -707,7 +764,10 @@
       "subcategory": "Drops",
       "images": [
         "/images/earrings/earrings-06.jpg",
-        "/images/earrings/earrings-02.jpg"
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-04.jpg"
       ],
       "stock": 10,
       "sku": "RSQ-EAR-006",
@@ -737,9 +797,12 @@
       "subcategory": "Hoops",
       "images": [
         "/images/earrings/earrings-07.jpg",
-        "/images/earrings/earrings-01.jpg"
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-04.jpg"
       ],
-      "stock": 6,
+      "stock": 5,
       "sku": "RSQ-EAR-007",
       "material": "18k Yellow Gold & 0.70ct Diamonds",
       "jewelleryType": "Statement Hoops",
@@ -768,7 +831,10 @@
       "subcategory": "Tennis",
       "images": [
         "/images/bracelets/bracelet-01.jpg",
-        "/images/bracelets/bracelet-02.jpg"
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-04.jpg",
+        "/images/bracelets/bracelet-05.jpg"
       ],
       "stock": 5,
       "sku": "RSQ-BRC-001",
@@ -801,9 +867,12 @@
       "subcategory": "Tennis",
       "images": [
         "/images/bracelets/bracelet-02.jpg",
-        "/images/bracelets/bracelet-01.jpg"
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-04.jpg",
+        "/images/bracelets/bracelet-05.jpg"
       ],
-      "stock": 4,
+      "stock": 3,
       "sku": "RSQ-BRC-002",
       "material": "18k White Gold & 2.8ct Diamonds",
       "jewelleryType": "Tennis Bracelet",
@@ -834,7 +903,10 @@
       "subcategory": "Tennis",
       "images": [
         "/images/bracelets/bracelet-03.jpg",
-        "/images/bracelets/bracelet-01.jpg"
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-04.jpg",
+        "/images/bracelets/bracelet-05.jpg"
       ],
       "stock": 6,
       "sku": "RSQ-BRC-003",
@@ -865,7 +937,10 @@
       "subcategory": "Chain",
       "images": [
         "/images/bracelets/bracelet-04.jpg",
-        "/images/bracelets/bracelet-01.jpg"
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-05.jpg"
       ],
       "stock": 9,
       "sku": "RSQ-BRC-004",
@@ -897,7 +972,10 @@
       "subcategory": "Tennis",
       "images": [
         "/images/bracelets/bracelet-05.jpg",
-        "/images/bracelets/bracelet-01.jpg"
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-04.jpg"
       ],
       "stock": 3,
       "sku": "RSQ-BRC-005",
@@ -928,7 +1006,10 @@
       "subcategory": "Chain",
       "images": [
         "/images/bracelets/bracelet-06.jpg",
-        "/images/bracelets/bracelet-01.jpg"
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-04.jpg"
       ],
       "stock": 15,
       "sku": "RSQ-BRC-006",
@@ -959,7 +1040,10 @@
       "subcategory": "Tennis",
       "images": [
         "/images/bracelets/bracelet-07.jpg",
-        "/images/bracelets/bracelet-01.jpg"
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-04.jpg"
       ],
       "stock": 4,
       "sku": "RSQ-BRC-007",
@@ -993,58 +1077,10 @@
       "selectedColour": "Yellow Gold"
     },
     {
-      "id": "cart-1796990389777-5fht",
-      "userId": "u-1796990375138",
-      "productId": "prod-1",
-      "quantity": 1,
-      "selectedSize": "5",
-      "selectedColour": "Yellow Gold"
-    },
-    {
-      "id": "cart-1796990393296-2kae",
-      "userId": "u-1796990375138",
-      "productId": "prod-2",
-      "quantity": 1,
-      "selectedSize": "5",
-      "selectedColour": "Champagne Gold"
-    },
-    {
-      "id": "cart-1796990540202-wh07",
-      "userId": "u-1796990375138",
-      "productId": "prod-9",
-      "quantity": 1,
-      "selectedSize": "16mm",
-      "selectedColour": "White Gold"
-    },
-    {
-      "id": "cart-1796990603011-buuj",
-      "userId": "u-1796990375138",
-      "productId": "prod-5",
-      "quantity": 1,
-      "selectedSize": "16 in",
-      "selectedColour": "Yellow Gold"
-    },
-    {
-      "id": "cart-1796990716782-nwib",
-      "userId": "u-1796990375138",
-      "productId": "prod-19",
-      "quantity": 1,
-      "selectedSize": "18 in",
-      "selectedColour": "Yellow Gold"
-    },
-    {
-      "id": "cart-1796990957443-dcpg",
-      "userId": "u-1796990375138",
-      "productId": "prod-24",
-      "quantity": 1,
-      "selectedSize": "20mm",
-      "selectedColour": "Yellow Gold"
-    },
-    {
       "id": "cart-1796991779615-z551",
       "userId": "u-admin-1",
       "productId": "prod-11",
-      "quantity": 1,
+      "quantity": 2,
       "selectedSize": "6.5 in",
       "selectedColour": "White Gold"
     },
@@ -1052,7 +1088,7 @@
       "id": "cart-1796992147237-57h3",
       "userId": "u-admin-1",
       "productId": "prod-5",
-      "quantity": 1,
+      "quantity": 6,
       "selectedSize": "16 in",
       "selectedColour": "Yellow Gold"
     },
@@ -1359,6 +1395,116 @@
       "trackingNumber": "",
       "createdAt": "2026-12-11T12:09:59.348Z",
       "updatedAt": "2026-12-11T12:09:59.348Z"
+    },
+    {
+      "id": "ORD-RSQ-1653",
+      "userId": "u-1796990375138",
+      "customerName": "shifa",
+      "customerEmail": "shifa@gmail.com",
+      "customerPhone": "+919526745274",
+      "address": {
+        "street": "pakkath(H),aliparampa(po)karinkallathani",
+        "city": "karinkallathani",
+        "state": "kerala",
+        "pincode": "679357",
+        "landmark": "karinkallathani"
+      },
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Lumière Oval Solitaire Ring",
+          "price": 148000,
+          "quantity": 1,
+          "selectedSize": "5",
+          "image": "/images/rings/ring-01.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Aurelia Pavé Sculpted Band",
+          "price": 68500,
+          "quantity": 1,
+          "selectedSize": "5",
+          "image": "/images/rings/ring-02.jpg"
+        },
+        {
+          "productId": "prod-9",
+          "name": "Atelier White Gold Pavé Hoops",
+          "price": 66000,
+          "quantity": 1,
+          "selectedSize": "16mm",
+          "image": "/images/earrings/earrings-03.jpg"
+        },
+        {
+          "productId": "prod-5",
+          "name": "Élan Herringbone Diamond Collar",
+          "price": 76000,
+          "quantity": 1,
+          "selectedSize": "16 in",
+          "image": "/images/necklaces/necklace-02.jpg"
+        },
+        {
+          "productId": "prod-19",
+          "name": "Vermeil Layered Atelier Chain",
+          "price": 49500,
+          "quantity": 1,
+          "selectedSize": "18 in",
+          "image": "/images/necklaces/necklace-06.jpg"
+        },
+        {
+          "productId": "prod-24",
+          "name": "Sovereign Gold Pavé Crescents",
+          "price": 74000,
+          "quantity": 1,
+          "selectedSize": "20mm",
+          "image": "/images/earrings/earrings-07.jpg"
+        }
+      ],
+      "subtotal": 482000,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 482000,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "orderStatus": "Pending",
+      "trackingNumber": "",
+      "createdAt": "2026-12-11T13:40:50.457Z",
+      "updatedAt": "2026-12-11T13:40:50.457Z"
+    },
+    {
+      "id": "ORD-RSQ-2131",
+      "userId": "u-1796990375138",
+      "customerName": "shifa",
+      "customerEmail": "shifa@gmail.com",
+      "customerPhone": "+919526745274",
+      "address": {
+        "street": "pakkath(H),aliparampa(po)karinkallathani",
+        "city": "karinkallathani",
+        "state": "kerala",
+        "pincode": "679357",
+        "landmark": "karinkallathani"
+      },
+      "items": [
+        {
+          "productId": "prod-11",
+          "name": "Glacier Platinum Tennis Bracelet",
+          "price": 192000,
+          "quantity": 1,
+          "selectedSize": "6.5 in",
+          "image": "/images/bracelets/bracelet-02.jpg"
+        }
+      ],
+      "subtotal": 192000,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 192000,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "orderStatus": "Pending",
+      "trackingNumber": "",
+      "createdAt": "2026-12-11T14:23:55.382Z",
+      "updatedAt": "2026-12-11T14:23:55.382Z"
     }
   ],
   "payments": [
@@ -1421,6 +1567,26 @@
       "status": "Pending",
       "transactionId": "COD-999348",
       "createdAt": "2026-12-11T12:09:59.348Z"
+    },
+    {
+      "id": "pay-1796996450488",
+      "orderId": "ORD-RSQ-1653",
+      "userId": "u-1796990375138",
+      "amount": 482000,
+      "method": "COD",
+      "status": "Pending",
+      "transactionId": "COD-450456",
+      "createdAt": "2026-12-11T13:40:50.457Z"
+    },
+    {
+      "id": "pay-1796999035413",
+      "orderId": "ORD-RSQ-2131",
+      "userId": "u-1796990375138",
+      "amount": 192000,
+      "method": "COD",
+      "status": "Pending",
+      "transactionId": "COD-035382",
+      "createdAt": "2026-12-11T14:23:55.382Z"
     }
   ],
   "reviews": [
@@ -1508,6 +1674,15 @@
       "newStock": 5,
       "reason": "Order ORD-RSQ-1003",
       "createdAt": "2026-12-05T15:45:00.000Z"
+    },
+    {
+      "id": "inv-1796999035449-prod-11",
+      "productId": "prod-11",
+      "productName": "Glacier Platinum Tennis Bracelet",
+      "change": -1,
+      "newStock": 3,
+      "reason": "Order ORD-RSQ-2131",
+      "createdAt": "2026-12-11T14:23:55.382Z"
     }
   ],
   "newsletterSubscribers": [

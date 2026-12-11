@@ -36,15 +36,8 @@ const Navbar = () => {
 
   return (
     <header className="sticky top-0 z-50 bg-[#F8F6F1]/95 backdrop-blur-md border-b border-[#E5DDD0]">
-      {/* Announcement Bar */}
-      <div className="bg-[#252321] text-[#F8F6F1] text-[10px] sm:text-[11px] tracking-[0.22em] uppercase py-2 px-4 text-center">
-        <span>Complimentary Insured Delivery Over ₹25,000</span>
-        <span className="hidden sm:inline mx-3 text-[#B89B68]">•</span>
-        <span className="hidden sm:inline">Atelier Privilege: Code ROSIQUE10 for 10% Off</span>
-      </div>
-
       {/* Main Navigation */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-18 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
         {/* Mobile Menu Toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
