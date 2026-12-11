@@ -1,0 +1,1520 @@
+{
+  "users": [
+    {
+      "id": "u-admin-1",
+      "username": "Rosique Atelier Admin",
+      "email": "admin@rosique.com",
+      "password": "Admin@123",
+      "role": "admin",
+      "phone": "+91 98200 11223",
+      "avatar": "/images/brand-story.jpg",
+      "status": "active",
+      "createdAt": "2026-01-10T09:00:00.000Z"
+    },
+    {
+      "id": "u-cust-1",
+      "username": "Elena Vance",
+      "email": "elena@rosique.com",
+      "password": "User@123",
+      "role": "user",
+      "phone": "+91 98111 45678",
+      "avatar": "/images/hero-banner.jpg",
+      "status": "active",
+      "createdAt": "2026-02-14T11:30:00.000Z"
+    },
+    {
+      "id": "u-cust-2",
+      "username": "Aarav Mehta",
+      "email": "aarav.mehta@example.com",
+      "password": "User@123",
+      "role": "user",
+      "phone": "+91 98765 43210",
+      "avatar": "/images/ring-01.jpg",
+      "status": "active",
+      "createdAt": "2026-03-02T14:15:00.000Z"
+    },
+    {
+      "id": "u-cust-3",
+      "username": "Sophia Laurent",
+      "email": "sophia.l@example.com",
+      "password": "User@123",
+      "role": "user",
+      "phone": "+91 99001 22334",
+      "avatar": "/images/necklace-01.jpg",
+      "status": "active",
+      "createdAt": "2026-04-18T16:40:00.000Z"
+    },
+    {
+      "id": "u-1796990375138",
+      "username": "shifa",
+      "email": "shifa@gmail.com",
+      "password": "shifa123",
+      "role": "user",
+      "phone": "",
+      "avatar": "/images/hero-banner.jpg",
+      "status": "active",
+      "createdAt": "2026-12-11T11:59:35.138Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-rings",
+      "name": "Rings",
+      "slug": "rings",
+      "description": "Sculpted 18k gold bands, solitaire diamonds, and heirloom signets.",
+      "image": "/images/rings/ring-01.jpg"
+    },
+    {
+      "id": "cat-necklaces",
+      "name": "Necklaces",
+      "slug": "necklaces",
+      "description": "Delicate chains, luminous pearls, and architectural pendants.",
+      "image": "/images/necklaces/necklace-01.jpg"
+    },
+    {
+      "id": "cat-earrings",
+      "name": "Earrings",
+      "slug": "earrings",
+      "description": "Refined hoops, sculptural drops, and pavé diamond studs.",
+      "image": "/images/earrings/earrings-01.jpg"
+    },
+    {
+      "id": "cat-bracelets",
+      "name": "Bracelets",
+      "slug": "bracelets",
+      "description": "Fine diamond tennis bracelets and minimalist hinged cuffs.",
+      "image": "/images/bracelets/bracelet-01.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Lumière Oval Solitaire Ring",
+      "description": "Handcrafted in recycled 18k yellow gold, the Lumière Solitaire features a 1.2ct ethically sourced oval-cut diamond set in a whisper-thin gallery with delicate micro-pavé shoulders.",
+      "price": 148000,
+      "originalPrice": 165000,
+      "category": "Rings",
+      "subcategory": "Solitaire",
+      "images": [
+        "/images/rings/ring-01.jpg",
+        "/images/rings/ring-02.jpg"
+      ],
+      "stock": 6,
+      "sku": "RSQ-RNG-001",
+      "material": "18k Recycled Yellow Gold & VVS1 Diamond",
+      "jewelleryType": "Fine Ring",
+      "weight": "4.2g",
+      "sizeOptions": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "colourOptions": [
+        "Yellow Gold",
+        "Rose Gold",
+        "White Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": true,
+      "rating": 4.9,
+      "reviewCount": 24
+    },
+    {
+      "id": "prod-2",
+      "name": "Aurelia Pavé Sculpted Band",
+      "description": "An architectural ribbon of 18k champagne gold traced with 0.45ct of pavé-set natural diamonds. Designed to stack effortlessly or stand alone as a modern signature.",
+      "price": 68500,
+      "originalPrice": 74000,
+      "category": "Rings",
+      "subcategory": "Bands",
+      "images": [
+        "/images/rings/ring-02.jpg",
+        "/images/rings/ring-01.jpg"
+      ],
+      "stock": 14,
+      "sku": "RSQ-RNG-002",
+      "material": "18k Champagne Gold & Natural Diamonds",
+      "jewelleryType": "Eternity Band",
+      "weight": "3.6g",
+      "sizeOptions": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colourOptions": [
+        "Champagne Gold",
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": true,
+      "rating": 4.8,
+      "reviewCount": 18
+    },
+    {
+      "id": "prod-3",
+      "name": "Céleste Platinum Solitaire Ring",
+      "description": "A luminous oval-cut diamond elevated in cool 18k white gold and platinum prongs for crisp, architectural brilliance.",
+      "price": 154000,
+      "originalPrice": 170000,
+      "category": "Rings",
+      "subcategory": "Solitaire",
+      "images": [
+        "/images/rings/ring-03.jpg",
+        "/images/rings/ring-01.jpg"
+      ],
+      "stock": 6,
+      "sku": "RSQ-RNG-003",
+      "material": "18k White Gold & 1.1ct Diamond",
+      "jewelleryType": "Solitaire Ring",
+      "weight": "4.5g",
+      "sizeOptions": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colourOptions": [
+        "White Gold",
+        "Platinum"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 12
+    },
+    {
+      "id": "prod-13",
+      "name": "Rosée Rose Gold Pavé Ring",
+      "description": "Warm 18k rose gold sculpted into a fluid contoured band encrusted with shimmering micro-pavé diamonds.",
+      "price": 72000,
+      "originalPrice": 79000,
+      "category": "Rings",
+      "subcategory": "Bands",
+      "images": [
+        "/images/rings/ring-04.jpg",
+        "/images/rings/ring-02.jpg"
+      ],
+      "stock": 9,
+      "sku": "RSQ-RNG-004",
+      "material": "18k Rose Gold & Natural Diamonds",
+      "jewelleryType": "Pavé Ring",
+      "weight": "3.8g",
+      "sizeOptions": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colourOptions": [
+        "Rose Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 9
+    },
+    {
+      "id": "prod-14",
+      "name": "Atelier Twin Signet Ring",
+      "description": "Bold geometric twin bands in satin-finished 18k yellow gold, inspired by Parisian architectural symmetry.",
+      "price": 84000,
+      "originalPrice": 92000,
+      "category": "Rings",
+      "subcategory": "Signet",
+      "images": [
+        "/images/rings/ring-05.jpg",
+        "/images/rings/ring-01.jpg"
+      ],
+      "stock": 5,
+      "sku": "RSQ-RNG-005",
+      "material": "18k Solid Yellow Gold",
+      "jewelleryType": "Signet Ring",
+      "weight": "6.2g",
+      "sizeOptions": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.7,
+      "reviewCount": 11
+    },
+    {
+      "id": "prod-15",
+      "name": "Étoile Blush Diamond Solitaire",
+      "description": "An intimate 0.9ct cushion-cut diamond cradled in warm 18k rose gold with a knife-edge silhouette.",
+      "price": 124000,
+      "originalPrice": 136000,
+      "category": "Rings",
+      "subcategory": "Solitaire",
+      "images": [
+        "/images/rings/ring-06.jpg",
+        "/images/rings/ring-04.jpg"
+      ],
+      "stock": 4,
+      "sku": "RSQ-RNG-006",
+      "material": "18k Rose Gold & 0.9ct VVS Diamond",
+      "jewelleryType": "Solitaire Ring",
+      "weight": "3.9g",
+      "sizeOptions": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colourOptions": [
+        "Rose Gold",
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 7
+    },
+    {
+      "id": "prod-16",
+      "name": "Maison Bespoke Crown Ring",
+      "description": "Hand-set at our heritage workbench, this collector's ring pairs a high-clarity brilliant diamond with a sculpted cathedral mount.",
+      "price": 162000,
+      "originalPrice": 178000,
+      "category": "Rings",
+      "subcategory": "Bridal",
+      "images": [
+        "/images/rings/ring-07.jpg",
+        "/images/rings/ring-01.jpg"
+      ],
+      "stock": 3,
+      "sku": "RSQ-RNG-007",
+      "material": "18k Yellow Gold & 1.3ct GIA Diamond",
+      "jewelleryType": "Atelier Ring",
+      "weight": "4.7g",
+      "sizeOptions": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 5,
+      "reviewCount": 15
+    },
+    {
+      "id": "prod-4",
+      "name": "Nacre Pearl & Diamond Pendant",
+      "description": "A luminous South Sea teardrop pearl suspended beneath a bezel-set solitaire diamond on an ultra-fine 18k gold cable chain.",
+      "price": 54000,
+      "originalPrice": 62000,
+      "category": "Necklaces",
+      "subcategory": "Pendants",
+      "images": [
+        "/images/necklaces/necklace-01.jpg",
+        "/images/necklaces/necklace-03.jpg"
+      ],
+      "stock": 12,
+      "sku": "RSQ-NCK-001",
+      "material": "18k Yellow Gold, South Sea Pearl & Diamond",
+      "jewelleryType": "Pendant Necklace",
+      "weight": "4.9g",
+      "sizeOptions": [
+        "16 in",
+        "18 in",
+        "20 in"
+      ],
+      "colourOptions": [
+        "Yellow Gold",
+        "White Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": true,
+      "rating": 4.9,
+      "reviewCount": 31
+    },
+    {
+      "id": "prod-5",
+      "name": "Élan Herringbone Diamond Collar",
+      "description": "Fluid 18k Italian gold herringbone chain paired with a centered floating diamond. Catches ambient light with a liquid-gold sheen.",
+      "price": 76000,
+      "originalPrice": 84000,
+      "category": "Necklaces",
+      "subcategory": "Chains",
+      "images": [
+        "/images/necklaces/necklace-02.jpg",
+        "/images/necklaces/necklace-04.jpg"
+      ],
+      "stock": 9,
+      "sku": "RSQ-NCK-002",
+      "material": "18k Solid Italian Yellow Gold & Diamond",
+      "jewelleryType": "Collar Necklace",
+      "weight": "9.4g",
+      "sizeOptions": [
+        "16 in",
+        "18 in"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 14
+    },
+    {
+      "id": "prod-6",
+      "name": "Aurore Rose Gold Pearl Drop",
+      "description": "Soft 18k rose gold cable chain suspending a radiant freshwater pearl and flush-set diamond accent.",
+      "price": 58000,
+      "originalPrice": 64000,
+      "category": "Necklaces",
+      "subcategory": "Pendants",
+      "images": [
+        "/images/necklaces/necklace-03.jpg",
+        "/images/necklaces/necklace-01.jpg"
+      ],
+      "stock": 8,
+      "sku": "RSQ-NCK-003",
+      "material": "18k Rose Gold, Pearl & Diamond",
+      "jewelleryType": "Pendant Necklace",
+      "weight": "4.6g",
+      "sizeOptions": [
+        "16 in",
+        "18 in"
+      ],
+      "colourOptions": [
+        "Rose Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.7,
+      "reviewCount": 10
+    },
+    {
+      "id": "prod-17",
+      "name": "Glacier White Gold Snake Chain",
+      "description": "Mirror-polished 18k white gold herringbone collar centered with a crisp bezel-set diamond.",
+      "price": 82000,
+      "originalPrice": 89000,
+      "category": "Necklaces",
+      "subcategory": "Chains",
+      "images": [
+        "/images/necklaces/necklace-04.jpg",
+        "/images/necklaces/necklace-02.jpg"
+      ],
+      "stock": 6,
+      "sku": "RSQ-NCK-004",
+      "material": "18k White Gold & 0.35ct Diamond",
+      "jewelleryType": "Collar Necklace",
+      "weight": "9.1g",
+      "sizeOptions": [
+        "16 in",
+        "18 in"
+      ],
+      "colourOptions": [
+        "White Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 8
+    },
+    {
+      "id": "prod-18",
+      "name": "Soleil Collarbone Diamond Strand",
+      "description": "Delicate champagne gold chain designed to rest effortlessly along the collarbone with a trio of graduated diamonds.",
+      "price": 64500,
+      "originalPrice": 71000,
+      "category": "Necklaces",
+      "subcategory": "Chains",
+      "images": [
+        "/images/necklaces/necklace-05.jpg",
+        "/images/necklaces/necklace-02.jpg"
+      ],
+      "stock": 10,
+      "sku": "RSQ-NCK-005",
+      "material": "18k Champagne Gold & Diamonds",
+      "jewelleryType": "Fine Necklace",
+      "weight": "5.3g",
+      "sizeOptions": [
+        "16 in",
+        "18 in"
+      ],
+      "colourOptions": [
+        "Champagne Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 16
+    },
+    {
+      "id": "prod-19",
+      "name": "Vermeil Layered Atelier Chain",
+      "description": "Textured 18k yellow gold links paired with a luminous baroque pearl charm for modern editorial layering.",
+      "price": 49500,
+      "originalPrice": 55000,
+      "category": "Necklaces",
+      "subcategory": "Medallions",
+      "images": [
+        "/images/necklaces/necklace-06.jpg",
+        "/images/necklaces/necklace-01.jpg"
+      ],
+      "stock": 11,
+      "sku": "RSQ-NCK-006",
+      "material": "18k Yellow Gold & Baroque Pearl",
+      "jewelleryType": "Layered Necklace",
+      "weight": "6.8g",
+      "sizeOptions": [
+        "18 in",
+        "20 in"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.6,
+      "reviewCount": 9
+    },
+    {
+      "id": "prod-20",
+      "name": "Nacre Platinum Drop Necklace",
+      "description": "An understated platinum and white gold pendant showcasing an iridescent teardrop pearl beneath a diamond halo.",
+      "price": 69000,
+      "originalPrice": 76000,
+      "category": "Necklaces",
+      "subcategory": "Pendants",
+      "images": [
+        "/images/necklaces/necklace-07.jpg",
+        "/images/necklaces/necklace-01.jpg"
+      ],
+      "stock": 5,
+      "sku": "RSQ-NCK-007",
+      "material": "18k White Gold, Pearl & Diamonds",
+      "jewelleryType": "Pendant Necklace",
+      "weight": "5.1g",
+      "sizeOptions": [
+        "16 in",
+        "18 in"
+      ],
+      "colourOptions": [
+        "White Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 12
+    },
+    {
+      "id": "prod-7",
+      "name": "Valmont Sculptural Diamond Hoops",
+      "description": "Tapered architectural hoops crafted in 18k yellow gold and lined with graduated brilliant-cut diamonds along the front curve.",
+      "price": 62000,
+      "originalPrice": 69000,
+      "category": "Earrings",
+      "subcategory": "Hoops",
+      "images": [
+        "/images/earrings/earrings-01.jpg",
+        "/images/earrings/earrings-03.jpg"
+      ],
+      "stock": 11,
+      "sku": "RSQ-EAR-001",
+      "material": "18k Yellow Gold & 0.55ct Diamonds",
+      "jewelleryType": "Hoop Earrings",
+      "weight": "5.2g",
+      "sizeOptions": [
+        "18mm",
+        "24mm"
+      ],
+      "colourOptions": [
+        "Yellow Gold",
+        "White Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": true,
+      "rating": 4.9,
+      "reviewCount": 27
+    },
+    {
+      "id": "prod-8",
+      "name": "Perle Baroque Drop Earrings",
+      "description": "Organic freshwater baroque pearls paired with articulated 18k gold bars and shimmering diamond studs for effortless evening movement.",
+      "price": 42000,
+      "originalPrice": 46000,
+      "category": "Earrings",
+      "subcategory": "Drops",
+      "images": [
+        "/images/earrings/earrings-02.jpg",
+        "/images/earrings/earrings-06.jpg"
+      ],
+      "stock": 16,
+      "sku": "RSQ-EAR-002",
+      "material": "18k Yellow Gold & Baroque Pearls",
+      "jewelleryType": "Drop Earrings",
+      "weight": "4.8g",
+      "sizeOptions": [
+        "One Size"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 13
+    },
+    {
+      "id": "prod-9",
+      "name": "Atelier White Gold Pavé Hoops",
+      "description": "Sculpted 18k white gold hoops illuminated with 0.50ct of micro-pavé diamonds and seamless click closures.",
+      "price": 66000,
+      "originalPrice": 72000,
+      "category": "Earrings",
+      "subcategory": "Hoops",
+      "images": [
+        "/images/earrings/earrings-03.jpg",
+        "/images/earrings/earrings-01.jpg"
+      ],
+      "stock": 8,
+      "sku": "RSQ-EAR-003",
+      "material": "18k White Gold & Micro-Pavé Diamonds",
+      "jewelleryType": "Hoop Earrings",
+      "weight": "5.0g",
+      "sizeOptions": [
+        "16mm",
+        "22mm"
+      ],
+      "colourOptions": [
+        "White Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.7,
+      "reviewCount": 19
+    },
+    {
+      "id": "prod-21",
+      "name": "Rosée Pearl Linear Drops",
+      "description": "Lustrous baroque pearls suspended from warm 18k rose gold linear bars.",
+      "price": 45000,
+      "originalPrice": 49500,
+      "category": "Earrings",
+      "subcategory": "Drops",
+      "images": [
+        "/images/earrings/earrings-04.jpg",
+        "/images/earrings/earrings-02.jpg"
+      ],
+      "stock": 12,
+      "sku": "RSQ-EAR-004",
+      "material": "18k Rose Gold & Baroque Pearls",
+      "jewelleryType": "Drop Earrings",
+      "weight": "4.6g",
+      "sizeOptions": [
+        "One Size"
+      ],
+      "colourOptions": [
+        "Rose Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 9
+    },
+    {
+      "id": "prod-22",
+      "name": "Céleste Rose Diamond Huggies",
+      "description": "Intimate everyday huggie hoops in 18k rose gold traced with brilliant-cut pavé diamonds.",
+      "price": 38500,
+      "originalPrice": 43000,
+      "category": "Earrings",
+      "subcategory": "Huggies",
+      "images": [
+        "/images/earrings/earrings-05.jpg",
+        "/images/earrings/earrings-01.jpg"
+      ],
+      "stock": 14,
+      "sku": "RSQ-EAR-005",
+      "material": "18k Rose Gold & Diamonds",
+      "jewelleryType": "Huggie Earrings",
+      "weight": "3.1g",
+      "sizeOptions": [
+        "12mm",
+        "15mm"
+      ],
+      "colourOptions": [
+        "Rose Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.7,
+      "reviewCount": 11
+    },
+    {
+      "id": "prod-23",
+      "name": "Champagne Silk Pearl Studs",
+      "description": "Soft champagne gold posts anchored with hand-matched organic pearls for timeless daytime poise.",
+      "price": 36000,
+      "originalPrice": 40000,
+      "category": "Earrings",
+      "subcategory": "Drops",
+      "images": [
+        "/images/earrings/earrings-06.jpg",
+        "/images/earrings/earrings-02.jpg"
+      ],
+      "stock": 10,
+      "sku": "RSQ-EAR-006",
+      "material": "18k Champagne Gold & Pearls",
+      "jewelleryType": "Pearl Earrings",
+      "weight": "4.2g",
+      "sizeOptions": [
+        "One Size"
+      ],
+      "colourOptions": [
+        "Champagne Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 14
+    },
+    {
+      "id": "prod-24",
+      "name": "Sovereign Gold Pavé Crescents",
+      "description": "Bold sculptural crescent hoops in high-contrast 18k yellow gold with twin rows of pavé diamonds.",
+      "price": 74000,
+      "originalPrice": 82000,
+      "category": "Earrings",
+      "subcategory": "Hoops",
+      "images": [
+        "/images/earrings/earrings-07.jpg",
+        "/images/earrings/earrings-01.jpg"
+      ],
+      "stock": 6,
+      "sku": "RSQ-EAR-007",
+      "material": "18k Yellow Gold & 0.70ct Diamonds",
+      "jewelleryType": "Statement Hoops",
+      "weight": "6.1g",
+      "sizeOptions": [
+        "20mm",
+        "26mm"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 8
+    },
+    {
+      "id": "prod-10",
+      "name": "Riviera 3ct Diamond Tennis Bracelet",
+      "description": "An enduring icon of fine jewellery: 3.0 carats of matched round brilliant diamonds individually articulated in 18k yellow gold four-prong settings.",
+      "price": 185000,
+      "originalPrice": 210000,
+      "category": "Bracelets",
+      "subcategory": "Tennis",
+      "images": [
+        "/images/bracelets/bracelet-01.jpg",
+        "/images/bracelets/bracelet-02.jpg"
+      ],
+      "stock": 5,
+      "sku": "RSQ-BRC-001",
+      "material": "18k Yellow Gold & 3.0ct VVS Diamonds",
+      "jewelleryType": "Tennis Bracelet",
+      "weight": "11.2g",
+      "sizeOptions": [
+        "6.5 in",
+        "7.0 in",
+        "7.5 in"
+      ],
+      "colourOptions": [
+        "Yellow Gold",
+        "White Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": true,
+      "rating": 5,
+      "reviewCount": 22
+    },
+    {
+      "id": "prod-11",
+      "name": "Glacier Platinum Tennis Bracelet",
+      "description": "2.8 carats of crisp colorless diamonds set in sleek 18k white gold links with a concealed double-safety clasp.",
+      "price": 192000,
+      "originalPrice": 215000,
+      "category": "Bracelets",
+      "subcategory": "Tennis",
+      "images": [
+        "/images/bracelets/bracelet-02.jpg",
+        "/images/bracelets/bracelet-01.jpg"
+      ],
+      "stock": 4,
+      "sku": "RSQ-BRC-002",
+      "material": "18k White Gold & 2.8ct Diamonds",
+      "jewelleryType": "Tennis Bracelet",
+      "weight": "10.8g",
+      "sizeOptions": [
+        "6.5 in",
+        "7.0 in",
+        "7.5 in"
+      ],
+      "colourOptions": [
+        "White Gold",
+        "Platinum"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 15
+    },
+    {
+      "id": "prod-12",
+      "name": "Rosée Diamond Line Bracelet",
+      "description": "A romantic 18k rose gold tennis bracelet set with 2.0 carats of warm-fire round brilliant diamonds.",
+      "price": 142000,
+      "originalPrice": 158000,
+      "category": "Bracelets",
+      "subcategory": "Tennis",
+      "images": [
+        "/images/bracelets/bracelet-03.jpg",
+        "/images/bracelets/bracelet-01.jpg"
+      ],
+      "stock": 6,
+      "sku": "RSQ-BRC-003",
+      "material": "18k Rose Gold & 2.0ct Diamonds",
+      "jewelleryType": "Line Bracelet",
+      "weight": "9.4g",
+      "sizeOptions": [
+        "6.5 in",
+        "7.0 in"
+      ],
+      "colourOptions": [
+        "Rose Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 8
+    },
+    {
+      "id": "prod-25",
+      "name": "Sovereign Sculpted Gold Chain",
+      "description": "Hand-linked 18k champagne gold bracelet designed to layer seamlessly beside fine watches or diamond bangles.",
+      "price": 68000,
+      "originalPrice": 75000,
+      "category": "Bracelets",
+      "subcategory": "Chain",
+      "images": [
+        "/images/bracelets/bracelet-04.jpg",
+        "/images/bracelets/bracelet-01.jpg"
+      ],
+      "stock": 9,
+      "sku": "RSQ-BRC-004",
+      "material": "18k Solid Champagne Gold",
+      "jewelleryType": "Chain Bracelet",
+      "weight": "12.5g",
+      "sizeOptions": [
+        "Small",
+        "Medium",
+        "Large"
+      ],
+      "colourOptions": [
+        "Champagne Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.7,
+      "reviewCount": 10
+    },
+    {
+      "id": "prod-26",
+      "name": "Lumière Pavé Eternity Bangle",
+      "description": "Precision-calibrated diamond links in 18k yellow gold delivering continuous 360-degree radiance.",
+      "price": 168000,
+      "originalPrice": 184000,
+      "category": "Bracelets",
+      "subcategory": "Tennis",
+      "images": [
+        "/images/bracelets/bracelet-05.jpg",
+        "/images/bracelets/bracelet-01.jpg"
+      ],
+      "stock": 3,
+      "sku": "RSQ-BRC-005",
+      "material": "18k Yellow Gold & 2.5ct Diamonds",
+      "jewelleryType": "Eternity Bracelet",
+      "weight": "10.1g",
+      "sizeOptions": [
+        "6.5 in",
+        "7.0 in"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": true,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 11
+    },
+    {
+      "id": "prod-27",
+      "name": "Atelier Silk Wrist Chain",
+      "description": "An ultra-fine 18k yellow gold wrist chain anchored with minimalist diamond stations for effortless daily elegance.",
+      "price": 34500,
+      "originalPrice": 39000,
+      "category": "Bracelets",
+      "subcategory": "Chain",
+      "images": [
+        "/images/bracelets/bracelet-06.jpg",
+        "/images/bracelets/bracelet-01.jpg"
+      ],
+      "stock": 15,
+      "sku": "RSQ-BRC-006",
+      "material": "18k Yellow Gold & 0.30ct Diamonds",
+      "jewelleryType": "Chain Bracelet",
+      "weight": "3.2g",
+      "sizeOptions": [
+        "6.5 in",
+        "7.0 in"
+      ],
+      "colourOptions": [
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "rating": 4.8,
+      "reviewCount": 7
+    },
+    {
+      "id": "prod-28",
+      "name": "Champagne Riviera Classic",
+      "description": "Soft 18k champagne gold diamond tennis bracelet offering understated warmth and fluid articulation.",
+      "price": 175000,
+      "originalPrice": 195000,
+      "category": "Bracelets",
+      "subcategory": "Tennis",
+      "images": [
+        "/images/bracelets/bracelet-07.jpg",
+        "/images/bracelets/bracelet-01.jpg"
+      ],
+      "stock": 4,
+      "sku": "RSQ-BRC-007",
+      "material": "18k Champagne Gold & 2.7ct Diamonds",
+      "jewelleryType": "Tennis Bracelet",
+      "weight": "10.6g",
+      "sizeOptions": [
+        "6.5 in",
+        "7.0 in",
+        "7.5 in"
+      ],
+      "colourOptions": [
+        "Champagne Gold",
+        "Yellow Gold"
+      ],
+      "available": true,
+      "featured": false,
+      "newArrival": false,
+      "bestSeller": false,
+      "rating": 4.9,
+      "reviewCount": 13
+    }
+  ],
+  "carts": [
+    {
+      "id": "cart-1",
+      "userId": "u-cust-1",
+      "productId": "prod-4",
+      "quantity": 1,
+      "selectedSize": "18 in",
+      "selectedColour": "Yellow Gold"
+    },
+    {
+      "id": "cart-1796990389777-5fht",
+      "userId": "u-1796990375138",
+      "productId": "prod-1",
+      "quantity": 1,
+      "selectedSize": "5",
+      "selectedColour": "Yellow Gold"
+    },
+    {
+      "id": "cart-1796990393296-2kae",
+      "userId": "u-1796990375138",
+      "productId": "prod-2",
+      "quantity": 1,
+      "selectedSize": "5",
+      "selectedColour": "Champagne Gold"
+    },
+    {
+      "id": "cart-1796990540202-wh07",
+      "userId": "u-1796990375138",
+      "productId": "prod-9",
+      "quantity": 1,
+      "selectedSize": "16mm",
+      "selectedColour": "White Gold"
+    },
+    {
+      "id": "cart-1796990603011-buuj",
+      "userId": "u-1796990375138",
+      "productId": "prod-5",
+      "quantity": 1,
+      "selectedSize": "16 in",
+      "selectedColour": "Yellow Gold"
+    },
+    {
+      "id": "cart-1796990716782-nwib",
+      "userId": "u-1796990375138",
+      "productId": "prod-19",
+      "quantity": 1,
+      "selectedSize": "18 in",
+      "selectedColour": "Yellow Gold"
+    },
+    {
+      "id": "cart-1796990957443-dcpg",
+      "userId": "u-1796990375138",
+      "productId": "prod-24",
+      "quantity": 1,
+      "selectedSize": "20mm",
+      "selectedColour": "Yellow Gold"
+    },
+    {
+      "id": "cart-1796991779615-z551",
+      "userId": "u-admin-1",
+      "productId": "prod-11",
+      "quantity": 1,
+      "selectedSize": "6.5 in",
+      "selectedColour": "White Gold"
+    },
+    {
+      "id": "cart-1796992147237-57h3",
+      "userId": "u-admin-1",
+      "productId": "prod-5",
+      "quantity": 1,
+      "selectedSize": "16 in",
+      "selectedColour": "Yellow Gold"
+    },
+    {
+      "id": "cart-1796994254848-qjeh",
+      "userId": "u-admin-1",
+      "productId": "prod-9",
+      "quantity": 1,
+      "selectedSize": "16mm",
+      "selectedColour": "White Gold"
+    }
+  ],
+  "wishlists": [
+    {
+      "id": "wish-1",
+      "userId": "u-cust-1",
+      "productId": "prod-1",
+      "addedAt": "2026-11-28T10:15:00.000Z"
+    },
+    {
+      "id": "wish-2",
+      "userId": "u-cust-1",
+      "productId": "prod-10",
+      "addedAt": "2026-12-01T14:20:00.000Z"
+    },
+    {
+      "id": "wish-1796990960999-fgs6",
+      "userId": "u-1796990375138",
+      "productId": "prod-24",
+      "addedAt": "2026-12-11T12:09:20.999Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-RSQ-1001",
+      "userId": "u-cust-1",
+      "customerName": "Elena Vance",
+      "customerEmail": "elena@rosique.com",
+      "customerPhone": "+91 98111 45678",
+      "address": {
+        "street": "42 Marine Drive, Heritage Enclave",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400020",
+        "landmark": "Near Oberoi Towers"
+      },
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Lumière Oval Solitaire Ring",
+          "price": 148000,
+          "quantity": 1,
+          "selectedSize": "6",
+          "image": "/images/ring-01.jpg"
+        }
+      ],
+      "subtotal": 148000,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 148000,
+      "paymentMethod": "Razorpay",
+      "paymentStatus": "Paid",
+      "orderStatus": "Delivered",
+      "trackingNumber": "RSQ-TRK-88412",
+      "createdAt": "2026-10-15T10:00:00.000Z",
+      "updatedAt": "2026-10-20T16:30:00.000Z"
+    },
+    {
+      "id": "ORD-RSQ-1002",
+      "userId": "u-cust-2",
+      "customerName": "Aarav Mehta",
+      "customerEmail": "aarav.mehta@example.com",
+      "customerPhone": "+91 98765 43210",
+      "address": {
+        "street": "18 Golf Links Avenue",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "pincode": "110003",
+        "landmark": "Opposite Khan Market"
+      },
+      "items": [
+        {
+          "productId": "prod-7",
+          "name": "Valmont Sculptural Diamond Hoops",
+          "price": 62000,
+          "quantity": 1,
+          "selectedSize": "18mm",
+          "image": "/images/earrings-01.jpg"
+        }
+      ],
+      "subtotal": 62000,
+      "shipping": 0,
+      "discount": 6200,
+      "couponCode": "ROSIQUE10",
+      "totalAmount": 55800,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "orderStatus": "Shipped",
+      "trackingNumber": "RSQ-TRK-99104",
+      "createdAt": "2026-11-18T12:20:00.000Z",
+      "updatedAt": "2026-11-20T09:10:00.000Z"
+    },
+    {
+      "id": "ORD-RSQ-1003",
+      "userId": "u-cust-3",
+      "customerName": "Sophia Laurent",
+      "customerEmail": "sophia.l@example.com",
+      "customerPhone": "+91 99001 22334",
+      "address": {
+        "street": "7 Indiranagar 100ft Road",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560038",
+        "landmark": "Near CMH Park"
+      },
+      "items": [
+        {
+          "productId": "prod-10",
+          "name": "Riviera 3ct Diamond Tennis Bracelet",
+          "price": 185000,
+          "quantity": 1,
+          "selectedSize": "7.0 in",
+          "image": "/images/bracelet-01.jpg"
+        }
+      ],
+      "subtotal": 185000,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 185000,
+      "paymentMethod": "Razorpay",
+      "paymentStatus": "Paid",
+      "orderStatus": "Confirmed",
+      "trackingNumber": "RSQ-TRK-99421",
+      "createdAt": "2026-12-05T15:45:00.000Z",
+      "updatedAt": "2026-12-06T10:00:00.000Z"
+    },
+    {
+      "id": "ORD-RSQ-1004",
+      "userId": "u-cust-1",
+      "customerName": "Elena Vance",
+      "customerEmail": "elena@rosique.com",
+      "customerPhone": "+91 98111 45678",
+      "address": {
+        "street": "42 Marine Drive, Heritage Enclave",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400020",
+        "landmark": "Near Oberoi Towers"
+      },
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Aurelia Pavé Sculpted Band",
+          "price": 68500,
+          "quantity": 1,
+          "selectedSize": "6",
+          "image": "/images/ring-02.jpg"
+        }
+      ],
+      "subtotal": 68500,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 68500,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "orderStatus": "Pending",
+      "trackingNumber": "",
+      "createdAt": "2026-12-10T09:12:00.000Z",
+      "updatedAt": "2026-12-10T09:12:00.000Z"
+    },
+    {
+      "id": "ORD-RSQ-8150",
+      "userId": "u-1796990375138",
+      "customerName": "shifa",
+      "customerEmail": "shifa@gmail.com",
+      "customerPhone": "+919526745274",
+      "address": {
+        "street": "pakkath(H),aliparampa(po)karinkallathani",
+        "city": "karinkallathani",
+        "state": "kerala",
+        "pincode": "679357",
+        "landmark": "karinkallathani"
+      },
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Lumière Oval Solitaire Ring",
+          "price": 148000,
+          "quantity": 1,
+          "selectedSize": "5",
+          "image": "/images/rings/ring-01.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Aurelia Pavé Sculpted Band",
+          "price": 68500,
+          "quantity": 1,
+          "selectedSize": "5",
+          "image": "/images/rings/ring-02.jpg"
+        },
+        {
+          "productId": "prod-9",
+          "name": "Atelier White Gold Pavé Hoops",
+          "price": 66000,
+          "quantity": 1,
+          "selectedSize": "16mm",
+          "image": "/images/earrings/earrings-03.jpg"
+        },
+        {
+          "productId": "prod-5",
+          "name": "Élan Herringbone Diamond Collar",
+          "price": 76000,
+          "quantity": 1,
+          "selectedSize": "16 in",
+          "image": "/images/necklaces/necklace-02.jpg"
+        }
+      ],
+      "subtotal": 358500,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 358500,
+      "paymentMethod": "Razorpay",
+      "paymentStatus": "Paid",
+      "orderStatus": "Confirmed",
+      "trackingNumber": "RSQ-TRK-85050",
+      "createdAt": "2026-12-11T12:04:01.350Z",
+      "updatedAt": "2026-12-11T12:04:01.350Z"
+    },
+    {
+      "id": "ORD-RSQ-2153",
+      "userId": "u-1796990375138",
+      "customerName": "shifa",
+      "customerEmail": "shifa@gmail.com",
+      "customerPhone": "9526745274",
+      "address": {
+        "street": "pakkath(H),aliparampa(po)karinkallathani",
+        "city": "karinkallathani",
+        "state": "kerala",
+        "pincode": "679357",
+        "landmark": "karinkallathani"
+      },
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Lumière Oval Solitaire Ring",
+          "price": 148000,
+          "quantity": 1,
+          "selectedSize": "5",
+          "image": "/images/rings/ring-01.jpg"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Aurelia Pavé Sculpted Band",
+          "price": 68500,
+          "quantity": 1,
+          "selectedSize": "5",
+          "image": "/images/rings/ring-02.jpg"
+        },
+        {
+          "productId": "prod-9",
+          "name": "Atelier White Gold Pavé Hoops",
+          "price": 66000,
+          "quantity": 1,
+          "selectedSize": "16mm",
+          "image": "/images/earrings/earrings-03.jpg"
+        },
+        {
+          "productId": "prod-5",
+          "name": "Élan Herringbone Diamond Collar",
+          "price": 76000,
+          "quantity": 1,
+          "selectedSize": "16 in",
+          "image": "/images/necklaces/necklace-02.jpg"
+        },
+        {
+          "productId": "prod-19",
+          "name": "Vermeil Layered Atelier Chain",
+          "price": 49500,
+          "quantity": 1,
+          "selectedSize": "18 in",
+          "image": "/images/necklaces/necklace-06.jpg"
+        },
+        {
+          "productId": "prod-24",
+          "name": "Sovereign Gold Pavé Crescents",
+          "price": 74000,
+          "quantity": 1,
+          "selectedSize": "20mm",
+          "image": "/images/earrings/earrings-07.jpg"
+        }
+      ],
+      "subtotal": 482000,
+      "shipping": 0,
+      "discount": 0,
+      "couponCode": "",
+      "totalAmount": 482000,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "orderStatus": "Pending",
+      "trackingNumber": "",
+      "createdAt": "2026-12-11T12:09:59.348Z",
+      "updatedAt": "2026-12-11T12:09:59.348Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1001",
+      "orderId": "ORD-RSQ-1001",
+      "userId": "u-cust-1",
+      "amount": 148000,
+      "method": "Razorpay",
+      "status": "Success",
+      "transactionId": "pay_demo_Rsq1001abc",
+      "createdAt": "2026-10-15T10:00:00.000Z"
+    },
+    {
+      "id": "pay-1002",
+      "orderId": "ORD-RSQ-1002",
+      "userId": "u-cust-2",
+      "amount": 55800,
+      "method": "COD",
+      "status": "Pending",
+      "transactionId": "COD-1002",
+      "createdAt": "2026-11-18T12:20:00.000Z"
+    },
+    {
+      "id": "pay-1003",
+      "orderId": "ORD-RSQ-1003",
+      "userId": "u-cust-3",
+      "amount": 185000,
+      "method": "Razorpay",
+      "status": "Success",
+      "transactionId": "pay_demo_Rsq1003xyz",
+      "createdAt": "2026-12-05T15:45:00.000Z"
+    },
+    {
+      "id": "pay-1004",
+      "orderId": "ORD-RSQ-1004",
+      "userId": "u-cust-1",
+      "amount": 68500,
+      "method": "COD",
+      "status": "Pending",
+      "transactionId": "COD-1004",
+      "createdAt": "2026-12-10T09:12:00.000Z"
+    },
+    {
+      "id": "pay-1796990641391",
+      "orderId": "ORD-RSQ-8150",
+      "userId": "u-1796990375138",
+      "amount": 358500,
+      "method": "Razorpay",
+      "status": "Success",
+      "transactionId": "pay_demo_RBL48SZF",
+      "createdAt": "2026-12-11T12:04:01.350Z"
+    },
+    {
+      "id": "pay-1796990999382",
+      "orderId": "ORD-RSQ-2153",
+      "userId": "u-1796990375138",
+      "amount": 482000,
+      "method": "COD",
+      "status": "Pending",
+      "transactionId": "COD-999348",
+      "createdAt": "2026-12-11T12:09:59.348Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-1",
+      "userId": "u-cust-1",
+      "username": "Elena Vance",
+      "rating": 5,
+      "comment": "The proportions of the oval solitaire are extraordinary. It catches the morning light with such quiet brilliance.",
+      "status": "approved",
+      "createdAt": "2026-10-25T11:00:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-4",
+      "userId": "u-cust-3",
+      "username": "Sophia Laurent",
+      "rating": 5,
+      "comment": "Worn every day since it arrived. The South Sea pearl has a warm ivory lustre that feels timeless.",
+      "status": "approved",
+      "createdAt": "2026-11-12T15:30:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "productId": "prod-7",
+      "userId": "u-cust-2",
+      "username": "Aarav Mehta",
+      "rating": 5,
+      "comment": "Gifted these hoops for our anniversary. Packaging and craftsmanship are truly world-class.",
+      "status": "approved",
+      "createdAt": "2026-11-24T18:10:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "ROSIQUE10",
+      "type": "percentage",
+      "value": 10,
+      "minOrderAmount": 25000,
+      "expiryDate": "2027-12-31",
+      "active": true
+    },
+    {
+      "id": "cpn-2",
+      "code": "ATELIER5000",
+      "type": "fixed",
+      "value": 5000,
+      "minOrderAmount": 50000,
+      "expiryDate": "2027-06-30",
+      "active": true
+    }
+  ],
+  "addresses": [
+    {
+      "id": "addr-1",
+      "userId": "u-cust-1",
+      "label": "Home",
+      "fullName": "Elena Vance",
+      "phone": "+91 98111 45678",
+      "street": "42 Marine Drive, Heritage Enclave",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400020",
+      "landmark": "Near Oberoi Towers",
+      "isDefault": true
+    }
+  ],
+  "inventoryLogs": [
+    {
+      "id": "inv-1",
+      "productId": "prod-1",
+      "productName": "Lumière Oval Solitaire Ring",
+      "change": -1,
+      "newStock": 7,
+      "reason": "Order ORD-RSQ-1001",
+      "createdAt": "2026-10-15T10:00:00.000Z"
+    },
+    {
+      "id": "inv-2",
+      "productId": "prod-10",
+      "productName": "Riviera 3ct Diamond Tennis Bracelet",
+      "change": -1,
+      "newStock": 5,
+      "reason": "Order ORD-RSQ-1003",
+      "createdAt": "2026-12-05T15:45:00.000Z"
+    }
+  ],
+  "newsletterSubscribers": [
+    {
+      "id": "sub-1",
+      "email": "elena@rosique.com",
+      "subscribedAt": "2026-10-01T08:00:00.000Z"
+    }
+  ]
+}
